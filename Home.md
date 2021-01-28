@@ -1,6 +1,6 @@
-Instalación de Moodle en local
+# Instalación de Moodle en local
 
-Requisitos para la instalación de Moodle
+## Requisitos para la instalación de Moodle
 
 * Espacio de disco: 200 MB para el código de Moodle, más cuanto Usted necesite para almacenar sus materialess
 
