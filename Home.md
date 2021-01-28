@@ -13,7 +13,7 @@
 Es necesario tener el XAMPP en nuestro ordenador para poder instalar el Moodle en local en nuestro ordenador
 
 Aquí os mostrare como instalar el XAMPP
-https://github.com/AlexGarciaaa/UF3A4-wordpress
+https://github.com/AlexGarciaaa/UF3A4-wordpress/wiki
 
 Una vez que tengamos el XAMPP ya podremos comenzar a instalar el Moodle en local
 
