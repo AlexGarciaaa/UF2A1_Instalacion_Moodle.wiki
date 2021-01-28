@@ -2,13 +2,17 @@
 
 ## Requisitos para la instalación de Moodle
 
-* Espacio de disco: 200 MB para el código de Moodle, más cuanto Usted necesite para almacenar sus materialess
+* Espacio de disco: 200 MB para el código de Moodle, más cuanto Usted necesite para almacenar sus materiales
 
 * Procesador: 1GHz (mínimo), se recomienda 2GHZ doble núcleo o más.
 
-* Memoria: 512 (mínimo), 1GB o más es fuertemente recomendado. ...
+* Memoria: 512 (mínimo), 1GB o más es fuertemente recomendado.
 
 * Considere servidores separados para el "frente en web" y la base de datos.
+
+Es necesario tener el XAMPP en nuestro ordenador para poder instalar el Moodle en local en nuestro ordenador
+
+Aquí os mostrare como instalar el XAMPP
 
 
 
