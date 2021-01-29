@@ -104,6 +104,7 @@ Una vez que tengamos el XAMPP ya podremos comenzar a instalar el Moodle en local
 
 
 18. Ya estará nuestra instalación finalizada y estaremos en nuestro en Moodle
+
 ![](https://github.com/AlexGarciaaa/UF2A1_Instalacion_Moodle/blob/main/Moodle%2018.PNG)
 
 
