@@ -66,7 +66,7 @@ Una vez que tengamos el XAMPP ya podremos comenzar a instalar el Moodle en local
 
 ![](https://github.com/AlexGarciaaa/UF2A1_Instalacion_Moodle/blob/main/Moodle%2012.PNG)
 
-13. Ahora nos comprobara el Moodle si tenemos errores en mi caso no tengo errores pero si tenemos nos aparecerá en rojo y lo tendremos que solucionar opera poder continuar con la instalacion 
+13. Ahora nos comprobara el Moodle si tenemos errores en mi caso no tengo errores pero si tenemos nos aparecerá en rojo y lo tendremos que solucionar para poder continuar con la instalación 
 
 ![](https://github.com/AlexGarciaaa/UF2A1_Instalacion_Moodle/blob/main/Moodle%2013.PNG)
 
