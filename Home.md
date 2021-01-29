@@ -18,6 +18,9 @@ https://github.com/AlexGarciaaa/UF3A4-wordpress/wiki
 Una vez que tengamos el XAMPP ya podremos comenzar a instalar el Moodle en local
 
 
+
+
+
 1. Lo primero que tendremos que hacer es dirigirnos a moodle.org para descargar la ultima versión de Moodle en local
 
 
